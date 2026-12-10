@@ -37,7 +37,7 @@
         "ext-mbstring": "*",
         "ext-pdo": "*",
         "code-distortion/fluent-dotenv": "^0.3.4",
-        "guzzlehttp/guzzle": "^6.3 | ^7.0",
+        "guzzlehttp/guzzle": "^6.3 | ^7.0 | ^8.0",
         "vlucas/phpdotenv": "^1.1 | ^2.0 | ^3.0 | ^4.0 | ^5.0"
     },
     "require-dev": {
