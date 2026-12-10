@@ -1,5 +1,5 @@
 {
-    "name": "code-distortion/adapt",
+    "name": "ulcuber/adapt",
     "description": "A Laravel package that builds databases for your tests, improving their speed.",
     "keywords": [
         "laravel",
@@ -22,7 +22,7 @@
         "DatabaseTransactions",
         "RefreshDatabase"
     ],
-    "homepage": "https://github.com/code-distortion/adapt",
+    "homepage": "https://github.com/ulcuber/adapt",
     "license": "MIT",
     "type": "library",
     "authors": [

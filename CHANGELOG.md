@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ### Added
 
 - Added `connections_to_check` to limit connections incompatible with internal DTOs
+- Added MySQL Unix Sockets support
 
 ## [0.12.15] - 2025-08-04
 

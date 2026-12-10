@@ -1,15 +1,17 @@
+NOTE: this is a fork of original `code-distortion/adapt` focused solely on bugfixing
+
 # Adapt - A Database Preparation Tool
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/code-distortion/adapt.svg?style=flat-square)](https://packagist.org/packages/code-distortion/adapt)
-![PHP Version](https://img.shields.io/badge/PHP-7.0%20to%208.4-blue?style=flat-square)
-![Laravel](https://img.shields.io/badge/laravel-5.1+%2C%206%2C%207%2C%208%2C%209%2C%2010%2C%2011%20%26%2012-blue?style=flat-square)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/code-distortion/adapt/run-tests.yml?branch=master&style=flat-square)](https://github.com/code-distortion/adapt/actions)
-[![Buy The World a Tree](https://img.shields.io/badge/treeware-%F0%9F%8C%B3-lightgreen?style=flat-square)](https://plant.treeware.earth/code-distortion/adapt)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/ulcuber/adapt.svg?style=flat-square)](https://packagist.org/packages/ulcuber/adapt)
+![PHP Version](https://img.shields.io/badge/PHP-7.0%20to%208.5-blue?style=flat-square)
+![Laravel](https://img.shields.io/badge/laravel-5.1+%2C%206%2C%207%2C%208%2C%209%2C%2010%2C%2011%2C%2012%20%26%2013-blue?style=flat-square)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/ulcuber/adapt/run-tests.yml?branch=master&style=flat-square)](https://github.com/ulcuber/adapt/actions)
+[![Buy The World a Tree](https://img.shields.io/badge/treeware-%F0%9F%8C%B3-lightgreen?style=flat-square)](https://plant.treeware.earth/ulcuber/adapt)
 [![Contributor Covenant](https://img.shields.io/badge/contributor%20covenant-v2.1%20adopted-ff69b4.svg?style=flat-square)](.github/CODE_OF_CONDUCT.md)
 
 
 
-**code-distortion/adapt** is a package for [Laravel](https://laravel.com/) that *builds databases for your tests*.
+**ulcuber/adapt** is a package for [Laravel](https://laravel.com/) that *builds databases for your tests*.
 
 
 
@@ -38,7 +40,7 @@ The documentation for this package has a [its own dedicated page](https://code-d
 
 ## Testing This Package
 
-- Clone this package: `git clone https://github.com/code-distortion/adapt.git .`
+- Clone this package: `git clone https://github.com/ulcuber/adapt.git .`
 - Run `composer install` to install dependencies
 - Run the tests: `composer test`
 
@@ -82,7 +84,8 @@ If you discover any security related issues, please email tim@code-distortion.ne
 
 ## Credits
 
-- [Tim Chandler](https://github.com/code-distortion)
+- [Tim Chandler](https://github.com/code-distortion) original author
+- [Victor](https://github.com/ulcuber) maintenance
 
 
 
