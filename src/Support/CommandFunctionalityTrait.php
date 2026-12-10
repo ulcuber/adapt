@@ -2,6 +2,7 @@
 
 namespace CodeDistortion\Adapt\Support;
 
+use CodeDistortion\Adapt\Support\Settings;
 use CodeDistortion\Adapt\Boot\BootCommandLaravel;
 use CodeDistortion\Adapt\DTO\CacheListDTO;
 use CodeDistortion\Adapt\Exceptions\AdaptConfigException;
@@ -37,8 +38,10 @@ trait CommandFunctionalityTrait
      */
     private function findDatabases(BootCommandLaravel $bootCommandLaravel, CacheListDTO $cacheListDTO)
     {
-        $connections = LaravelSupport::configArray('database.connections');
-        foreach (array_keys($connections) as $connection) {
+        $connections = config(Settings::LARAVEL_CONFIG_NAME . '.connections_to_check')
+            ?? array_keys(LaravelSupport::configArray('database.connections'));
+
+        foreach ($connections as $connection) {
             try {
                 $builder = $bootCommandLaravel->makeNewBuilder((string) $connection);
                 $cacheListDTO->databases((string) $connection, $builder->buildDatabaseMetaInfos());

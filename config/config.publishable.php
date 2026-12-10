@@ -323,4 +323,16 @@ return [
         ],
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Array of connections to check in Adapt commands
+    |--------------------------------------------------------------------------
+    | artisan adapt:clear
+    | artisan adapt:list
+    |
+    | Useful to limit connections and remove settings not compatible with internal DTOs
+    */
+
+    'connections_to_check' => null,
+
 ];

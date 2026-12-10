@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 
 
+## [0.13.0] - 2026-12-10
+
+### Added
+
+- Added `connections_to_check` to limit connections incompatible with internal DTOs
+
 ## [0.12.15] - 2025-08-04
 
 ### Fixed
